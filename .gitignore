@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+.cache/
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python virtual environments (used by helper scripts, if any)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
